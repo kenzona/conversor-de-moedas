@@ -1,0 +1,1 @@
+Aplicação desenvolvida em React Native para conversão de moedas, registrando as transações em um histórico. A conversão é realizada com dados da ExchangeRate-API, garantindo cotações atualizadas. Além disso, a aplicação utiliza a API AppState, abordada em aula, para gerenciar o estado do aplicativo.
